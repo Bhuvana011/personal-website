@@ -1,0 +1,124 @@
+body{
+    background-color:#FFDFE9;
+}
+.bow{
+    height:120px;
+    float:right;
+    margin-top:-15px;
+}
+h1{
+    text-align: center;
+    font-size:35px;
+}
+.intro-to-me{
+    text-align:center;
+}
+.projects{
+    height:199px;
+    margin-right:11px;
+    filter: sepia(10%) hue-rotate(15deg) brightness(100%);
+    float:center;
+}
+#proj{
+    text-align: center;
+}
+.community{
+    display:flex;
+}
+.descriptions{
+    margin-left:35px;
+    width:180px;
+}
+.comm_proj{
+    margin-left:40px;
+    margin-top:20px;
+    height:240px;
+    width:200px;
+}
+.container-descripton{
+   display: flex;       
+  justify-content: center;  
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.container-descriptons{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.christmas_tree{
+    position:relative;
+    width:600px;
+    margin: 0 auto;
+    display: block;
+}
+.tree{
+    width:100%;
+
+}
+.orn-1{
+    position:absolute;
+    width:130px;
+    left:350px;
+    top:500px
+}
+.orn-2{
+    position:absolute;
+    width:140px;
+    left:125px;
+    top:550px;
+}
+.orn-3{
+    position:absolute;
+    width:130px;
+    left:250px;
+    top:200px;
+}
+.orn-4{
+    position:absolute;
+    width:130px;
+    left:200px;
+    top:375px
+}
+.me{
+    width:75px;
+    float:left;
+    margin-right: 15px;
+}
+a{
+    text-decoration: none;
+    color:black;
+}
+.gallery{
+    display: inline-block;
+    margin: 0 auto;
+}
+.cropped{
+    display: inline-block;
+    margin: 0 auto;
+    border:2px solid pink;
+    margin:2px;
+}
+
+.blahaj{
+    float:right;
+    animation: swim 10s linear infinite;
+}
+
+@keyframes swim{
+    0%{
+        transform: translateX(5vw);
+    }
+    50%{
+        transform: translateX(-100vw);
+    }
+    100%{
+        transform: translateX(5vw)
+    }
+}
+
+button{
+    font-family:'tahoma',sans-serif;
+    cursor:pointer;
+}
