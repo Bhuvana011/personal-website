@@ -14,3 +14,6 @@ One ornament has all of my favorite pictures, another has my favorite memory of 
 <img width="942" height="442" alt="image" src="https://github.com/user-attachments/assets/a2794e35-72e2-4592-98b8-f0b4a19c430c" />
 
 Also! There's blahaj cuz I love blahaj :3! 
+<img width="908" height="482" alt="image" src="https://github.com/user-attachments/assets/3ef1097a-e952-4b35-a229-b9a8e45423bf" />
+
+Also there is music and images! All are under the creative commons liscence.
